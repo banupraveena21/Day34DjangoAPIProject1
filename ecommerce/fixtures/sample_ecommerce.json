@@ -1,0 +1,190 @@
+[
+  {
+    "model": "ecommerce.customer",
+    "pk": 1,
+    "fields": {
+      "name": "Alice Johnson",
+      "email": "alice@example.com",
+      "phone_number": "1234567890"
+    }
+  },
+  {
+    "model": "ecommerce.customer",
+    "pk": 2,
+    "fields": {
+      "name": "Bob Smith",
+      "email": "bob@example.com",
+      "phone_number": "9876543210"
+    }
+  },
+  {
+    "model": "ecommerce.customer",
+    "pk": 3,
+    "fields": {
+      "name": "Carol Lee",
+      "email": "carol@example.com",
+      "phone_number": "1112223333"
+    }
+  },
+  {
+    "model": "ecommerce.customer",
+    "pk": 4,
+    "fields": {
+      "name": "David Kim",
+      "email": "david@example.com",
+      "phone_number": "4445556666"
+    }
+  },
+  {
+    "model": "ecommerce.customer",
+    "pk": 5,
+    "fields": {
+      "name": "Eva Green",
+      "email": "eva@example.com",
+      "phone_number": "7778889999"
+    }
+  },
+  {
+    "model": "ecommerce.product",
+    "pk": 1,
+    "fields": {
+      "name": "Laptop",
+      "price": "1200.00",
+      "stock_quantity": 10
+    }
+  },
+  {
+    "model": "ecommerce.product",
+    "pk": 2,
+    "fields": {
+      "name": "Smartphone",
+      "price": "800.00",
+      "stock_quantity": 15
+    }
+  },
+  {
+    "model": "ecommerce.product",
+    "pk": 3,
+    "fields": {
+      "name": "Headphones",
+      "price": "150.00",
+      "stock_quantity": 30
+    }
+  },
+  {
+    "model": "ecommerce.product",
+    "pk": 4,
+    "fields": {
+      "name": "Keyboard",
+      "price": "70.00",
+      "stock_quantity": 25
+    }
+  },
+  {
+    "model": "ecommerce.product",
+    "pk": 5,
+    "fields": {
+      "name": "Monitor",
+      "price": "300.00",
+      "stock_quantity": 12
+    }
+  },
+  {
+    "model": "ecommerce.product",
+    "pk": 6,
+    "fields": {
+      "name": "Mouse",
+      "price": "50.00",
+      "stock_quantity": 40
+    }
+  },
+  {
+    "model": "ecommerce.product",
+    "pk": 7,
+    "fields": {
+      "name": "USB Cable",
+      "price": "10.00",
+      "stock_quantity": 100
+    }
+  },
+  {
+    "model": "ecommerce.order",
+    "pk": 1,
+    "fields": {
+      "customer": 1,
+      "order_date": "2025-08-10",
+      "status": "Pending",
+      "products": [1, 2]
+    }
+  },
+  {
+    "model": "ecommerce.order",
+    "pk": 2,
+    "fields": {
+      "customer": 2,
+      "order_date": "2025-08-11",
+      "status": "Shipped",
+      "products": [3, 4]
+    }
+  },
+  {
+    "model": "ecommerce.order",
+    "pk": 3,
+    "fields": {
+      "customer": 3,
+      "order_date": "2025-08-12",
+      "status": "Delivered",
+      "products": [1, 5, 6]
+    }
+  },
+  {
+    "model": "ecommerce.order",
+    "pk": 4,
+    "fields": {
+      "customer": 4,
+      "order_date": "2025-08-13",
+      "status": "Pending",
+      "products": [7]
+    }
+  },
+  {
+    "model": "ecommerce.order",
+    "pk": 5,
+    "fields": {
+      "customer": 5,
+      "order_date": "2025-08-14",
+      "status": "Shipped",
+      "products": [2, 3, 6]
+    }
+  },
+  {
+    "model": "ecommerce.order",
+    "pk": 6,
+    "fields": {
+      "customer": 1,
+      "order_date": "2025-08-15",
+      "status": "Delivered",
+      "products": [4, 5]
+    }
+  },
+  {
+    "model": "ecommerce.order",
+    "pk": 7,
+    "fields": {
+      "customer": 2,
+      "order_date": "2025-08-16",
+      "status": "Pending",
+      "products": [1, 3, 7]
+    }
+  },
+  {
+    "model": "ecommerce.order",
+    "pk": 8,
+    "fields": {
+      "customer": 3,
+      "order_date": "2025-08-17",
+      "status": "Delivered",
+      "products": [6, 7]
+    }
+  }
+]
